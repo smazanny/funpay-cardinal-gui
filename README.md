@@ -16,7 +16,7 @@
 
 ## Установка
 1. Убедись, что у тебя уже установлен и настроен [FunPay Cardinal](https://github.com/sidor0912/FunPayCardinal) (заполнен `configs/_main.cfg`).
-2. Скачай архив `FunPayCardinal_GUI_Public_v1.2.zip` из раздела **Releases** и распакуй все файлы прямо в папку с `FunPayCardinal` (рядом с `main.py`).
+2. Скачай архив `FunPayCardinal_GUI_Public_v1.0.zip` из раздела **Releases** и распакуй все файлы прямо в папку с `FunPayCardinal` (рядом с `main.py`).
 3. Один раз запусти `Install_GUI_Libs.bat` для установки библиотек (`pywebview`, `pystray`, `pillow`).
 4. Запускай панель через `Start_GUI.bat`.
 
