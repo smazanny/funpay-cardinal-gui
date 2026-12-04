@@ -10,6 +10,10 @@
 - **Полное управление ботом** — консоль с цветными логами, автоответ, автовыдача, приветствие, ЧС, прокси, переключатели и сворачивание в системный трей.
 - **Режим приватности** — размытие баланса, ников и ID заказов в один клик.
 
+<img width="1164" height="739" alt="Снимок экрана 2026-12-04 154815" src="https://github.com/user-attachments/assets/e3a22dfb-3d48-4c00-8a7c-82d9d85d9505" />
+<img width="1165" height="730" alt="Снимок экрана 2026-12-04 154728" src="https://github.com/user-attachments/assets/b89cf4ed-c27b-4d35-bd18-a499799dbe3f" />
+<img width="1163" height="731" alt="Снимок экрана 2026-12-04 153259" src="https://github.com/user-attachments/assets/cae91e18-3a10-4687-bc70-bcd001ae828c" />
+
 ## Установка
 1. Убедись, что у тебя уже установлен и настроен [FunPay Cardinal](https://github.com/sidor0912/FunPayCardinal) (заполнен `configs/_main.cfg`).
 2. Скачай архив `FunPayCardinal_GUI_Public_v1.2.zip` из раздела **Releases** и распакуй все файлы прямо в папку с `FunPayCardinal` (рядом с `main.py`).
